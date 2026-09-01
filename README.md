@@ -81,3 +81,6 @@ git clone https://github.com/TU_USUARIO/PP_TP1_LEGAJO.git
 3. **Ejecutar:**
 * Localiza la clase `App.java` dentro del paquete `src`.
 * Haz clic derecho sobre `App.java` y selecciona `Run 'App.main()'`.
+
+4. **Importante:**
+Durante la ejecución en la terminal, el sistema solicitará el tipo de actividad. Debe ingresar charla o taller escribiendo la opción en minúsculas para asegurar su correcto procesamiento.
